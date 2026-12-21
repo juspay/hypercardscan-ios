@@ -15,8 +15,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "HyperCardScan",
-            url: "https://public.releases.juspay.in/release/ios/hyper-sdk/2.2.10.2/HyperCardScan.zip",
-            checksum: "1592f6abcec8e3d032f8d6b1d09aa6d9136f3e538c575c03b9db17521aba55ae"
+            url: "https://public.releases.juspay.in/release/ios/hyper-sdk/2.2.10.3/HyperCardScan.zip",
+            checksum: "e602fa4818de7c6b42dc628d6d48f6030e88d748228e1d7af8624749f3214c43"
         )
     ]
 )
